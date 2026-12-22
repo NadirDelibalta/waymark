@@ -1,12 +1,13 @@
 /* Waymark: çevrimdışı çalışma dosyası.
    Bir dosyayı değiştirirsen SURUM değerini de değiştir; yoksa telefonlar eski sürümde kalır. */
-const SURUM = '45f1bbb645';
+const SURUM = '16cc0b7348';
 const DOSYALAR = [
   "./",
   "manifest.webmanifest",
   "fonts/hanken-latin-ext.woff2",
   "fonts/hanken-latin.woff2",
   "icons/apple-touch-icon.png",
+  "icons/favicon.png",
   "icons/icon-192.png",
   "icons/icon-512.png",
   "icons/maskable-512.png",

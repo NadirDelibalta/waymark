@@ -8,9 +8,9 @@
 <meta name="application-name" content="Waymark">
 <meta name="claude:search" content="Waymark, GTA VI Rehberi. Türkçe, resmî olmayan GTA 6 rehberi: lüks saatler, çete operasyonları, para ve uyuşturucu zulaları, gözetleme noktaları, gizli yerler, sualtı keşifleri ve gizli arabalar. Her kayıtta kaynak bağlantısı, kanıt etiketi ve tarih var; arama, süzgeçler, spoiler kontrolü ve bulundu takibi içerir. Unofficial Turkish GTA 6 locations guide and checklist with a calm, image-led night and daylight layout.">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="icon" href="icons/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<meta name="theme-color" content="#0a0f1a">
+<meta name="theme-color" content="#060607">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Waymark">
@@ -55,8 +55,10 @@ details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px 
 <g id="palm"><path d="M-4 0C-2-34 0-62 8-92L13-90C7-60 5-32 6 0Z"/><path d="M10-91C-4-112-30-112-44-92C-28-101-8-99 10-91ZM10-91C-8-98-32-86-36-62C-24-80-8-88 10-91ZM10-91C4-116-14-132-34-128C-14-122-2-108 10-91ZM10-91C14-118 34-130 54-120C34-118 20-106 10-91ZM10-91C28-108 54-102 62-80C46-94 28-95 10-91ZM10-91C30-92 44-76 44-54C36-72 26-84 10-91Z"/></g>
 </defs></svg>
 <style>
-header{position:sticky;top:0;z-index:20;background:var(--night);padding:env(safe-area-inset-top,0px) max(5vw,18px) 0}
+header{position:sticky;top:0;z-index:20;padding:env(safe-area-inset-top,0px) max(5vw,18px) 0}
 header .in{display:flex;align-items:center;gap:0 6px;min-height:52px;flex-wrap:wrap}
+header.night{background:linear-gradient(90deg,#060607,#1d1d20 55%,#3a3b3f)}
+.wm{height:22px;width:auto;aspect-ratio:4.651;flex:none;overflow:visible}
 .logo{font-weight:700;font-size:18px;letter-spacing:-.01em;color:var(--ink);text-decoration:none;margin-right:auto;min-height:44px;display:flex;align-items:center;gap:10px;white-space:nowrap}.logo span{font-size:15px;font-weight:500;letter-spacing:0;color:var(--dim)}.sub{display:none}@media(max-width:900px){.logo span{display:none}.sub{display:block;font-weight:600;font-size:19px;margin-bottom:12px;color:#5fe3dc}}
 nav{display:flex;align-items:center}nav a,nav button,#snd,#menu{min-height:44px;display:flex;align-items:center;gap:7px;padding:0 13px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;background:none;border:0;border-radius:8px}nav a:hover,nav button:hover,#snd:hover,#menu:hover{color:var(--teal)}
 #menu{display:none}#snd[aria-pressed=true]{color:var(--teal)}#snd .off,#snd[aria-pressed=true] .on{display:inline}#snd .on,#snd[aria-pressed=true] .off{display:none}
@@ -66,7 +68,7 @@ nav{display:flex;align-items:center}nav a,nav button,#snd,#menu{min-height:44px;
 </style>
 <a class="skip" href="#rehber">Rehbere geç</a>
 <header class="night"><div class="in">
-<a class="logo" href="#ust"><svg width="26" height="26" viewBox="90 120 350 260" fill="none" aria-hidden="true"><path d="M118 176L188 346L256 226L324 346L394 176" stroke="currentColor" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/><circle cx="394" cy="168" r="42" fill="#ff5aa8"/></svg>Waymark<span>GTA VI Rehberi</span></a>
+<a class="logo" href="#ust"><svg class="wm" viewBox="15 -697 4186 900" role="img" aria-label="Waymark"><path fill="#fff" d="M224 0 15 -697H142L290 -185L428 -657H547L685 -185L833 -697H959L751 0H633L478 -513H498L342 0ZM1286 0 1277 -79V-311Q1277 -357 1248 -381Q1220 -404 1170 -404Q1130 -404 1091 -388Q1052 -373 1020 -343L958 -420Q1007 -464 1062 -483Q1116 -502 1179 -502Q1280 -502 1336 -452Q1392 -401 1392 -311V0ZM1134 9Q1080 9 1037 -11Q995 -31 971 -67Q947 -103 947 -151Q947 -193 964 -223Q982 -254 1010 -270Q1035 -285 1066 -291Q1097 -298 1132 -298H1287V-211H1149Q1132 -211 1115 -208Q1098 -205 1085 -196Q1075 -188 1069 -177Q1063 -166 1063 -151Q1063 -120 1087 -102Q1110 -85 1150 -85Q1185 -85 1213 -100Q1242 -115 1259 -142Q1277 -169 1277 -204L1310 -144Q1298 -92 1272 -58Q1246 -24 1210 -7Q1175 9 1134 9ZM1519 203 1618 -35 1431 -493H1558L1680 -151L1803 -493H1929L1645 203ZM1987 0V-493H2104V-365L2079 -348Q2087 -393 2104 -423Q2120 -452 2143 -470Q2166 -487 2191 -495Q2217 -502 2242 -502Q2282 -502 2317 -487Q2352 -472 2377 -438Q2402 -403 2411 -343L2343 -321Q2358 -388 2385 -427Q2413 -467 2450 -485Q2487 -502 2529 -502Q2592 -502 2631 -475Q2670 -447 2688 -403Q2706 -359 2706 -309V0H2590V-280Q2590 -320 2580 -347Q2571 -374 2552 -388Q2533 -402 2502 -402Q2471 -402 2449 -385Q2427 -369 2416 -336Q2405 -303 2405 -253V0H2289V-284Q2289 -343 2267 -372Q2245 -402 2204 -402Q2172 -402 2150 -385Q2127 -368 2116 -336Q2104 -303 2104 -253V0ZM3123 0 3114 -79V-311Q3114 -357 3085 -381Q3057 -404 3007 -404Q2967 -404 2928 -388Q2889 -373 2857 -343L2795 -420Q2844 -464 2899 -483Q2953 -502 3016 -502Q3117 -502 3173 -452Q3229 -401 3229 -311V0ZM2971 9Q2917 9 2874 -11Q2832 -31 2808 -67Q2784 -103 2784 -151Q2784 -193 2801 -223Q2819 -254 2847 -270Q2872 -285 2903 -291Q2934 -298 2969 -298H3124V-211H2986Q2969 -211 2952 -208Q2935 -205 2922 -196Q2912 -188 2906 -177Q2900 -166 2900 -151Q2900 -120 2924 -102Q2947 -85 2987 -85Q3022 -85 3050 -100Q3079 -115 3096 -142Q3114 -169 3114 -204L3147 -144Q3135 -92 3109 -58Q3083 -24 3047 -7Q3012 9 2971 9ZM3328 0V-493H3446V-360L3425 -357Q3430 -400 3453 -433Q3477 -465 3511 -484Q3545 -502 3579 -502Q3604 -502 3626 -496Q3648 -490 3672 -476L3616 -371Q3605 -377 3587 -382Q3570 -387 3554 -387Q3533 -387 3514 -379Q3494 -372 3478 -356Q3463 -340 3455 -314Q3450 -300 3448 -278Q3445 -256 3445 -216V0ZM4062 0 3916 -231 3835 -141V-287L4031 -493H4179L4001 -309L4201 0ZM3728 0V-697H3845V0Z"/></svg><span>GTA VI Rehberi</span></a>
 <button id="snd" type="button" aria-pressed="false" aria-label="Arayüz sesi"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="on" d="M16.500 9a4 4 0 010 6M19 6.500a8 8 0 010 11"/><path class="off" d="M17 9.500l5 5M22 9.500l-5 5"/></svg><span id="sndt">Ses kapalı</span></button>
 <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
 <nav id="nav" aria-label="Ana menü"><a href="#rehber">Rehber</a><a href="#saatler">Saatler</a><a href="#harita">Harita</a><a href="#telefon">Telefona ekle</a><a href="#kapsam">Kapsam</a><button type="button" data-panel>Ayarlar</button></nav>
